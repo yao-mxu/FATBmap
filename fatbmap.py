@@ -42,6 +42,15 @@ logo = "GlobalHealth.png"
 if os.path.exists(logo):
     st.sidebar.image(logo)
 
+st.sidebar.markdown(
+    "<p style='font-size:14px; color:#444; line-height:1.4;'>"
+    "This map helps you find health care services for immigrants in Santa Clara "
+    "and San Mateo Counties. Each listing includes service details and the date "
+    "it was last updated."
+    "</p>",
+    unsafe_allow_html=True,
+)
+
 # Marker colour (folium.Icon colour name) and legend swatch per category.
 CATEGORY_STYLE = {
     "Reproductive Health": {"icon_color": "pink",   "swatch": "#F4A6C0", "icon": "heart"},
